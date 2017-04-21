@@ -73,4 +73,6 @@ Assembly-UnityScript.dll | DLL file containing compiled UnityScript files
 
 C# and UnityScript files are compiled into the Assembly-CSharp.dll and Assembly-UnityScript.dll DLLs respectively, which can be found inside the Managed folder.
 
-DDLs can be decompiled using [ILSpy](http://ilspy.net/)
+DDLs can be decompiled using [ILSpy](http://ilspy.net/) or [dnSpy](https://github.com/0xd4d/dnSpy) which allow modifying and recompiling assembly files.
+
+<a href="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png"><img src="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png" width="450"></a>
