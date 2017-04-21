@@ -15,7 +15,7 @@ The folder structure of a game built with Unity 5 (Windows target) :
     │   level0.resS
         ...
     |   levelN
-    |   leveln.resS
+    |   levelN.resS
     │   sharedassets0.assets
     │   sharedassets0.assets.resS
         ...
@@ -55,9 +55,14 @@ The folder structure of a game built with Unity 5 (Windows target) :
             unity_builtin_extra
 ```
 
-
+\* : Name chosen during building
 
 File/Directory | Description
 --- | ---
 *.exe | Executable file of the game
 *_Data | Data folder containing the game resources
+level0-levelN | Files containing game scenes data, each scene has its own file
+sharedassets0-sharedassetsN | Game assets are split into sharedassets and .resS files
+Managed | Folder containing unity DLLs
+Assembly-CSharp.dll | DLL file containing compiled C# files
+Assembly-UnityScript.dll | DLL file containing compiled UnityScript files
