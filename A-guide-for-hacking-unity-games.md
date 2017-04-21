@@ -1,6 +1,6 @@
 1. [Unity game folder structure](#unity-game-folder-structure)
 2. [Extracting and editing code](#extracting-and-editing-code)
-3. Extracting assets
+3. [Extracting assets](#extracting-assets)
 
 ## Unity game folder structure
 
@@ -76,3 +76,5 @@ C# and UnityScript files are compiled into the Assembly-CSharp.dll and Assembly-
 DDLs can be decompiled using [ILSpy](http://ilspy.net/) or [dnSpy](https://github.com/0xd4d/dnSpy) which allow modifying and recompiling assembly files.
 
 <a href="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png"><img src="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png" width="450"></a>
+
+## Extracting assets
