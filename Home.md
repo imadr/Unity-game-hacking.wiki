@@ -1,5 +1,5 @@
 1. [Unity game folder structure](#unity-game-folder-structure)
-2. Extracting and editing code
+2. [Extracting and editing code](#extracting-and-editing-code)
 3. Extracting assets
 
 ## Unity game folder structure
@@ -21,6 +21,7 @@ The folder structure of a game built with Unity 5 (Windows target) :
         ...
     |   sharedassetsN.assets
     |   sharedassetsN.assets.resS
+    |   resources.assets
     ├───Managed
     │       Assembly-CSharp.dll
     │       Assembly-UnityScript.dll
@@ -63,6 +64,13 @@ File/Directory | Description
 *_Data | Data folder containing the game resources
 level0-levelN | Files containing game scenes data, each scene has its own file
 sharedassets0-sharedassetsN | Game assets are split into sharedassets and .resS files
+resources.assets | Assets found in the project resources folders and their dependencies are stored in this file
 Managed | Folder containing unity DLLs
 Assembly-CSharp.dll | DLL file containing compiled C# files
 Assembly-UnityScript.dll | DLL file containing compiled UnityScript files
+
+## Extracting and editing code
+
+C# and UnityScript files are compiled into the Assembly-CSharp.dll and Assembly-UnityScript.dll DLLs respectively, which can be found inside the Managed folder.
+
+DDLs can be decompiled using [ILSpy](http://ilspy.net/)
