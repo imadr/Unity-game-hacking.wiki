@@ -81,5 +81,7 @@ DDLs can be decompiled using [ILSpy](http://ilspy.net/) or [dnSpy](https://githu
 
 Assets are stored in the .assets .resS files. Content of these files can be unpacked with one of these tools :
 
+Tool | Description
 --- | ---
-Unity Assets Explorer | Can extract textures to .DDS format, meshes to .43 format
+[Unity Assets Explorer](http://zenhax.com/viewtopic.php?f=9&t=36) | Can extract textures to .DDS format, meshes to .43 format
+[DisUnity](https://github.com/ata4/disunity) | Command-line tool in java that can extract raw data
