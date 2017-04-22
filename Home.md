@@ -78,3 +78,7 @@ DDLs can be decompiled using [ILSpy](http://ilspy.net/) or [dnSpy](https://githu
 <a href="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png"><img src="https://github.com/xcsh/Unity-game-hacking/wiki/images/dnspy.png" width="450"></a>
 
 ## Extracting assets
+
+Assets are stored in the .assets .resS files. Content of these files can be unpacked with one of these tools :
+
+Unity Assets Explorer | Can extract textures to .DDS format, meshes to .43 format
