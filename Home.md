@@ -93,6 +93,6 @@ Tool | Description
 
 The [DDS](https://en.wikipedia.org/wiki/DirectDraw_Surface) files can be opened/converted/edited with this [gimp plugin](http://registry.gimp.org/node/70) or this [photoshop plugin](https://developer.nvidia.com/nvidia-texture-tools-adobe-photoshop).
 
-#### Another way of extracting meshes :
+#### Another way of extracting meshes and textures :
 
-Use [3D Ripper DX](http://www.deep-shadows.com/hax/3DRipperDX.htm).
+Use [3D Ripper DX](http://www.deep-shadows.com/hax/3DRipperDX.htm) (doesn't support 64 bits binaries) or [Ninja Ripper](http://cgig.ru/en/2012/10/ho-to-use-ninja-ripper/).
